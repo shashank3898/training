@@ -3,4 +3,7 @@ public class Hello implements Serializable{
 		//System.out.println("First Output");
 		System.out.println("Second Output");
 	}
+	public String method(){
+		return"Hello";
+	}
 }
